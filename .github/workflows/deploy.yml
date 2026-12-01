@@ -49,6 +49,8 @@ jobs:
 
           VITE_COMMITTEECLASH_GRAPH: ${{ vars.VITE_COMMITTEECLASH_GRAPH }}
 
+          VITE_AOC_LEADERBOARD_ID_AND_KEY: ${{ vars.VITE_AOC_LEADERBOARD_ID_AND_KEY }}
+
       # Astro will produce a build in `dist/`
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
