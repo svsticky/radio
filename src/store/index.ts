@@ -13,6 +13,7 @@ import screen, {
   stateConfig,
 } from './state';
 import { useDispatch, useSelector } from 'react-redux';
+import { adventOfCode } from './api/adventofcode';
 
 /**
  * nextState is the transition function for the state machine. It
@@ -151,6 +152,7 @@ export function getFirstState(displayInternal: boolean): StateMachineState {
  */
 const store = configureStore({
   reducer: {
+    [adventOfCode.reducerPath]: adventOfCode.reducer,
     [koala.reducerPath]: koala.reducer,
     [contentful.reducerPath]: contentful.reducer,
     [github.reducerPath]: github.reducer,
@@ -159,6 +161,7 @@ const store = configureStore({
   },
   middleware(getDefaultMiddleware) {
     return getDefaultMiddleware()
+      .concat(adventOfCode.middleware)
       .concat(koala.middleware)
       .concat(contentful.middleware)
       .concat(github.middleware)

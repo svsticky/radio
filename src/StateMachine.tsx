@@ -1,14 +1,15 @@
 import { useEffect } from 'react';
 import {
-  SnowHeight,
   Activities,
   Ad,
+  AdventOfCode,
   BoardText,
-  Quotes,
   Commits,
   CommitteeClash,
+  Quotes,
+  SnowHeight,
 } from './components';
-import { useAppDispatch, nextState, useAppSelector } from './store';
+import { nextState, useAppDispatch, useAppSelector } from './store';
 import { StateMachineState, togglePaused } from './store/state';
 
 export interface StateMachineSlideProps {
@@ -70,6 +71,8 @@ export function StateMachine() {
   switch (state.current) {
     case StateMachineState.Activities:
       return <Activities current={state.screenCurrentIndex} />;
+    case StateMachineState.AdventOfCode:
+      return <AdventOfCode />;
     case StateMachineState.Advertisement:
       return <Ad current={state.screenCurrentIndex} />;
     case StateMachineState.BoardText:

@@ -3,6 +3,7 @@ import { getFirstState } from '.';
 
 export enum StateMachineState {
   Activities,
+  AdventOfCode,
   Advertisement,
   BoardText,
   Commits,
@@ -63,6 +64,13 @@ export const stateConfig = [
     enabled:
       enabled('VITE_SHOW_COMMITTEECLASH_PAGE') &&
       !!import.meta.env.VITE_COMMITTEECLASH_GRAPH,
+    internal: true,
+  },
+  {
+    state: StateMachineState.AdventOfCode,
+    enabled:
+      enabled('VITE_SHOW_AOC_PAGE') &&
+      !!import.meta.env.VITE_AOC_LEADERBOARD_ID_AND_KEY,
     internal: true,
   },
 ];

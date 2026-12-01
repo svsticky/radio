@@ -17,8 +17,11 @@ interface ImportMetaEnv {
 
   readonly VITE_WEATHER_API_TOKEN: string;
 
+  readonly VITE_AOC_LEADERBOARD_ID_AND_KEY?: string;
+
   readonly VITE_SHOW_ACTIVITIES_PAGE?: string;
   readonly VITE_SHOW_ADVERTISEMENT_PAGE?: string;
+  readonly VITE_SHOW_AOC_PAGE?: string;
   readonly VITE_SHOW_BOARDTEXT_PAGE?: string;
   readonly VITE_SHOW_COMMITS_PAGE?: string;
   readonly VITE_SHOW_COMMITTEECLASH_PAGE?: string;
