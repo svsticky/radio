@@ -18,7 +18,7 @@ export default function AdventOfCode() {
       <TopBar />
       <div>
         <h1 className="commits-title">Advent Of Code</h1>
-        <table>
+        <table className="aoc-table">
           <thead>
             <tr>
               <th />
