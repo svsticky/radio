@@ -48,6 +48,7 @@ jobs:
           VITE_WEATHER_API_TOKEN: ${{ secrets.VITE_WEATHER_API_TOKEN }}
 
           VITE_COMMITTEECLASH_GRAPH: ${{ vars.VITE_COMMITTEECLASH_GRAPH }}
+          VITE_SNOW_HEIGHT_URL: ${{ vars.VITE_SNOW_HEIGHT_URL }}
 
       # Astro will produce a build in `dist/`
       - name: Upload build artifacts
