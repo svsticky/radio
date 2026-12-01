@@ -345,3 +345,35 @@ video.video-ad {
   height: 100%;
   border: none;
 }
+
+/* -------------------- ADVENT OF CODE ------------------- */
+.aoc-name {
+  text-align: right;
+  font-weight: bold;
+}
+
+.aoc-day {
+  color: gray;
+  width: 20px;
+  text-align: center;
+}
+
+.aoc-day-passed {
+  color: lime;
+}
+
+.aoc-star {
+  text-align: center;
+}
+
+.aoc-level-2 {
+  color: gold;
+}
+
+.aoc-level-1 {
+  color: silver;
+}
+
+.aoc-level-0 {
+  color: gray;
+}

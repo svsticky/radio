@@ -1,5 +1,6 @@
 export { default as Activities } from './Activities';
 export { default as Ad } from './Ad';
+export { default as AdventOfCode } from './AdventOfCode';
 export { default as BoardText } from './BoardText';
 export { default as Clock } from './Clock';
 export { default as Commits } from './Commits';
