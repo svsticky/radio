@@ -354,7 +354,7 @@ video.video-ad {
 
 .aoc-day {
   color: gray;
-  width: 20px;
+  min-width: 60px;
   text-align: center;
 }
 
@@ -371,7 +371,7 @@ video.video-ad {
 }
 
 .aoc-level-1 {
-  color: silver;
+  color: white;
 }
 
 .aoc-level-0 {
@@ -380,4 +380,10 @@ video.video-ad {
 
 .aoc-table {
   font-size: 3rem;
+}
+
+.aoc-number {
+  min-width: 8rem;
+  text-align: right;
+  padding-right: 2rem;
 }

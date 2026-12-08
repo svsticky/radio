@@ -40,8 +40,8 @@ export default function AdventOfCode() {
             {leaderboard.map((member, index) => (
               <tr key={index}>
                 <td className="aoc-name">{member.name}</td>
-                <td>{member.local_score}</td>
-                <td>{member.stars}</td>
+                <td className="aoc-number">{member.local_score}</td>
+                <td className="aoc-number">{member.stars}</td>
                 {Array(12)
                   .fill(0)
                   .map((_, dayIndex) => {
