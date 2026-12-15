@@ -28,6 +28,7 @@ type ActivityProps = Activity & { active: boolean };
 export default function Activity({
   active,
   name,
+  committee,
   start_date,
   end_date,
   has_start_time,
@@ -65,7 +66,9 @@ export default function Activity({
 
   return (
     <li className={`activity ${active ? ' active' : ''}`} ref={activityRef}>
-      <h1>{name}</h1>
+      <h1>
+        {committee} | {name}
+      </h1>
       <div className="details">
         <div>
           {startDate}
