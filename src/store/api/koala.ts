@@ -3,6 +3,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 type ResponseActivity = {
   id: string | number;
   name: string;
+  organizerName: string;
   start_date?: string;
   end_date?: string | null;
   dateTimeStart?: string;
@@ -22,6 +23,7 @@ type ResponseActivity = {
 export type Activity = {
   id: string;
   name: string;
+  committee: string;
   start_date: string;
   end_date: string | null;
   poster: string;
@@ -89,6 +91,7 @@ export const koala = createApi({
             return {
               id: act.id.toString(),
               name: act.name,
+              committee: act.organizerName,
               start_date: startDate,
               end_date: endDate,
               poster: posterUrl,
